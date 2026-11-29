@@ -25,5 +25,14 @@ A través de filtros dinámicos, indicadores clave, gráficos actualizables y un
 ## Instrucciones de instalación y ejecución local
 1. Clona o descarga este repositorio en tu equipo:
    ```bash
-   git clone [https://github.com/](https://github.com/)carlosaps00/tarea4.git
-   cd tarea4
+   git clone https://github.com/carlosaps00/tarea4.git
+cd tarea4
+
+## Autoría y datos del curso
+Estudiante: Carlos Alberto Peña Salas
+
+Curso: Programación para el análisis de datos (203008069) — Grupo 36
+
+Universidad: Universidad Nacional Abierta y a Distancia (UNAD) — ECBTI
+
+Fecha: 28/11/2026
