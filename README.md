@@ -1,6 +1,6 @@
 # Esperanza de Vida en el Mundo (OMS · 2000–2015) — Dashboard Interactiva
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]([URL_DE_STREAMLIT])
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]([https://dashboard-oms-vida-203008069.streamlit.app/])
 
 ## Descripción del proyecto
 Este proyecto presenta un dashboard interactivo desarrollado en **Streamlit** a partir del Análisis Exploratorio de Datos (EDA) realizado en la Tarea 3 del curso *Programación para el análisis de datos* (203008069) sobre el dataset *Life Expectancy (WHO)* de la Organización Mundial de la Salud.
@@ -13,7 +13,7 @@ A través de filtros dinámicos, indicadores clave, gráficos actualizables y un
 ![Vista general del dashboard en Streamlit](captura_dashboard.png)
 
 ## Enlace al dashboard publicado
-* **Streamlit Community Cloud:** `[URL_DE_STREAMLIT]`
+* **Streamlit Community Cloud:** `https://dashboard-oms-vida-203008069.streamlit.app/`
 
 ## Hallazgos principales del EDA
 * La esperanza de vida global en el conjunto analizado tiene un promedio de **69.22 años** (mediana de **72.10 años** y desviación estándar de **9.52 años**).
